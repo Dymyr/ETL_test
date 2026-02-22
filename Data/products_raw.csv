@@ -1,0 +1,7 @@
+product_id,product_name,category,is_active,launch_date
+P01,Beer 330ml,Beverages,Yes,2022-01-01
+P02,Beer 500ML,beverages,yes,01/02/2022
+P03,WINE 750ml,Wine,TRUE,2022/03/01
+P04,Cider 330ml,,No,2022-04-01
+P05,Whiskey 1L,Spirits,False,
+
